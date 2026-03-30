@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Drift Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="brand">Neon Drift</div>
+    <button id="themeToggle" class="btn ghost" aria-label="Toggle theme">Shift Theme</button>
+  </header>
+
+  <main class="container">
+    <section class="hero card">
+      <p class="kicker">Creative playground</p>
+      <h1>Create. Remix. Launch.</h1>
+      <p class="subtitle">A unique one-page website concept with interactive gradients, floating particles, and dynamic idea generation.</p>
+      <div class="cta-row">
+        <button id="ideaBtn" class="btn primary">Generate New Idea</button>
+        <a class="btn ghost" href="#showcase">Explore</a>
+      </div>
+      <p id="ideaOutput" class="idea-output" role="status">Tap “Generate New Idea” to get a fresh website concept.</p>
+    </section>
+
+    <section id="showcase" class="grid">
+      <article class="card tilt">
+        <h2>Adaptive Colors</h2>
+        <p>The palette subtly morphs through cyberpunk-inspired gradients for a living interface.</p>
+      </article>
+      <article class="card tilt">
+        <h2>Motion Depth</h2>
+        <p>Mouse movement creates parallax lighting to make each card feel responsive and tactile.</p>
+      </article>
+      <article class="card tilt">
+        <h2>Instant Concepts</h2>
+        <p>Built-in idea generator offers unique site concepts that creators can use as launch points.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">Made with bold colors + clean code.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
